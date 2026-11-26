@@ -10,10 +10,9 @@ English · [简体中文](README.zh-CN.md)
 
 <a href="https://www.bilibili.com/video/BV17M8P6EEgD/"><img src="https://i0.hdslb.com/bfs/archive/cc477eb429164de56ab0dedf5ecca89e3a3bac65.jpg" width="480" alt="终于 FinalCut+自动剪辑 — chatcut-to-fcpxml walkthrough"></a>
 
-**[终于😲 FinalCut+自动剪辑](https://www.bilibili.com/video/BV17M8P6EEgD/)** · 3:48 · Bilibili · in Chinese
+**[终于😲 FinalCut+自动剪辑](https://www.bilibili.com/video/BV17M8P6EEgD/)** · 3:48 · Chinese audio · [阿方mini on Bilibili](https://space.bilibili.com/3493282782906557)
 
-A full run: ChatCut edit in, Final Cut Pro project out.
-<!-- YouTube version: add a line here once it's up. -->
+Follow a ChatCut edit into Final Cut Pro and see what stays editable on the timeline.
 
 Cuts land on the exact frame. Overlay tracks stay separate lanes. Zoom moves come across as live, editable keyframes. Music keeps its dB and its fades. Captions arrive in FCP's own caption lane.
 

@@ -12,10 +12,9 @@
 
 <a href="https://www.bilibili.com/video/BV17M8P6EEgD/"><img src="https://i0.hdslb.com/bfs/archive/cc477eb429164de56ab0dedf5ecca89e3a3bac65.jpg" width="480" alt="终于 FinalCut+自动剪辑"></a>
 
-**[终于😲 FinalCut+自动剪辑](https://www.bilibili.com/video/BV17M8P6EEgD/)** · 3:48 · 哔哩哔哩
+**[终于😲 FinalCut+自动剪辑](https://www.bilibili.com/video/BV17M8P6EEgD/)** · 3:48 · 中文口播 · [哔哩哔哩：阿方mini](https://space.bilibili.com/3493282782906557)
 
-从 ChatCut 的成片到 Final Cut Pro 工程，完整走一遍。
-<!-- YouTube 版：传好之后在这里加一行。 -->
+跟着一条 ChatCut 时间线走进 Final Cut Pro，看看导入后哪些内容还能继续剪。
 
 剪辑点落在准确的那一帧。叠加轨还是分开的轨。推镜过去是活的关键帧，落地还能接着拖。音乐的 dB 和淡入淡出都在。字幕进的是 FCP 自己的字幕轨。
 
